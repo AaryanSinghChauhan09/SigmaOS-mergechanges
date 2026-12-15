@@ -1,0 +1,16 @@
+[component]
+name = "SigmaOS-mergechanges"
+tier = 3
+stability = "beta"
+language = "rust"
+description = "mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields (devscripts)"
+upstream = []
+
+[contract]
+provides = ["mergechanges", "sigmaos-mergechanges"]
+depends_on = []
+
+[maturity]
+status = "Implemented"
+test_evidence = "cargo test"
+next_milestone = "none"
