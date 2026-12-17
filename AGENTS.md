@@ -31,3 +31,7 @@ cargo fmt --check
   subshell-surviving `exit 1` on unrecognized Files entries, and the
   perl flip-flop PGP strip (keeps only lines between first and second
   blank lines).
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-mergechanges-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
