@@ -1,6 +1,6 @@
 ---
 name: sigmaos-mergechanges-maintenance
-description: Maintain SigmaOS-mergechanges (system): mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields (devscripts)
+description: "Maintain SigmaOS-mergechanges (system): mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields (devscripts)"
 ---
 
 # SigmaOS-mergechanges Maintenance & Parity Skill
