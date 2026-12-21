@@ -4,7 +4,7 @@ mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields
 
 ## Overview
 
-`SigmaOS-mergechanges` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-mergechanges` — mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields (devscripts). It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
