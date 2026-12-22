@@ -6,7 +6,7 @@ mergechanges-compatible merger of .changes Architecture:/Files:/checksums fields
 
 SigmaOS-mergechanges is a SigmaOS component. **Language:** rust · **Tier:** 3 · **Stability:** beta
 
-**Provides:** `mergechanges` `sigmaos-mergechanges`
+**Provides:** `mergechanges`, `sigmaos-mergechanges`
 
 **Depends on:** (none)
 
