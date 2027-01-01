@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: mergechanges-compatible .changes merger (devscripts)
- mergechanges-compatible .changes merger (devscripts)
+ SigmaOS component: mergechanges-compatible .changes merger (devscripts)
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
