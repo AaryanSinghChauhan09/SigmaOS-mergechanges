@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 fn main() {
     let prog = std::env::args()
         .next()

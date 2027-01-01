@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! mergechanges-compatible merger for `.changes` files — a faithful
 //! port of the devscripts bash script, including its awk/sed/grep
 //! pipeline semantics and `set -e` failure modes.
