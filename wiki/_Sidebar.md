@@ -1,6 +1,7 @@
 ## SigmaOS-mergechanges
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-mergechanges — Development Plan
 - [mergechanges_Wiki](mergechanges_Wiki.md) — SigmaOS-mergechanges Component Wiki
 
 ## Fleet
